@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/logo.webp" alt="Shards Of Light" width="280">
+<img src="assets/img/logo-v2.jpg" alt="Shards Of Light" width="280">
 
 # Shards Of Light: Website
 
