@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Shards Of Light</title>
+<meta name="description" content="Shards Of Light is a snowy 2D platformer. Read the privacy policy, terms and contact support.">
+<meta name="theme-color" content="#62c8ff">
+<meta property="og:title" content="Home | Shards Of Light">
+<meta property="og:description" content="Shards Of Light is a snowy 2D platformer. Read the privacy policy, terms and contact support.">
+<meta property="og:image" content="assets/img/logo.webp">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<div id="progress"></div>
+<div id="runner" aria-hidden="true"><span class="sprite s-run" style="--s:.22"></span></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/icon.png" alt="Shards Of Light icon"><span>Shards Of Light</span></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+      <button class="theme-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <img class="logo" src="assets/img/logo.webp" alt="Shards Of Light game logo: a little red hero holding a glowing crystal" width="300" height="300">
+    <h1>Collect the shards.<br>Bring back the light!</h1>
+    <p class="lead">Shards Of Light is a cheerful 2D platformer. Run, jump and swing through frozen worlds, dodge crabs, imps and snowmen, and gather coins, letters and crystal gems to earn up to <strong>three stars</strong> on every level.</p>
+    <div class="btn-row">
+      <a class="btn" href="privacy-policy.html">🛡️ Privacy Policy</a>
+      <a class="btn gold" href="terms.html">📜 Terms &amp; Conditions</a>
+      <a class="btn green" href="support.html">💬 Contact Support</a>
+    </div>
+    <div class="scene" aria-hidden="true">
+  <span class="coin-float" style="left:12%;bottom:118px;animation-delay:-0s"></span><span class="coin-float" style="left:22%;bottom:140px;animation-delay:-0.4s"></span><span class="coin-float" style="left:34%;bottom:120px;animation-delay:-0.8s"></span><span class="coin-float" style="left:58%;bottom:130px;animation-delay:-0.2s"></span><span class="coin-float" style="left:72%;bottom:150px;animation-delay:-0.6s"></span><span class="coin-float" style="left:86%;bottom:118px;animation-delay:-1s"></span>
+  <div class="actor hero-run"><span class="sprite s-run" style="--s:.55"></span></div>
+  <div class="actor chase-1"><span class="sprite s-crab" style="--s:.6"></span></div>
+  <div class="actor chase-2"><span class="sprite s-imp" style="--s:.6"></span></div>
+  <div class="actor chase-3"><span class="sprite s-sniper" style="--s:.6"></span></div>
+  <div class="ground"></div>
+</div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2 class="title-ribbon reveal">About the game</h2>
+    <div class="grid g4">
+      <div class="card tilt reveal summary-card"><div class="ico">🏃</div><h3>Fast, friendly platforming</h3><p>Simple touch controls built for phones: run, jump, climb ladders and swing on ropes.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">⭐</div><h3>Three stars per level</h3><p>Collect every coin, every letter of the hero's name and every crystal gem to win all three stars.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">❄️</div><h3>Snowy worlds &amp; bosses</h3><p>Slippery ice, falling stones and big snowball battles wait in the frozen levels.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">📴</div><h3>Plays offline</h3><p>Progress is saved on your device. No account and no sign-up are needed to play.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">🎩</div><h3>Outfits for your hero</h3><p>Spend the coins and gems you earn on costumes, skins and accessories. No real money.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">🎯</div><h3>Missions &amp; rewards</h3><p>Daily rewards, missions and achievements give you something new to chase.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">🕹️</div><h3>Play your way</h3><p>Joystick or buttons, Medium or Hard, and graphics settings to suit your phone.</p></div>
+      <div class="card tilt reveal summary-card"><div class="ico">🗺️</div><h3>Two chapters</h3><p>Cross the frozen lands, then head into town and on to the Keeper's House.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2 class="title-ribbon blue reveal">Meet the cast</h2>
+    <div class="grid g3">
+      <div class="card character reveal"><div class="stage"><span class="sprite s-idle" style="--s:.7"></span></div><h3>The Hero</h3><p>A brave little red explorer who loves shiny crystals.</p></div>
+      <div class="card character reveal"><div class="stage"><span class="sprite s-crab" style="--s:.85"></span></div><h3>Sneaky Crab</h3><p>Patrols the platforms. Jump over it or defeat it!</p></div>
+      <div class="card character reveal"><div class="stage"><span class="sprite s-imp" style="--s:.85"></span></div><h3>Cheeky Imp</h3><p>Fast and a little bit grumpy.</p></div>
+      <div class="card character reveal"><div class="stage"><span class="sprite s-snow" style="--s:.7"></span></div><h3>Frosty the Thrower</h3><p>Loves throwing snowballs at visitors.</p></div>
+      <div class="card character reveal"><div class="stage"><span class="sprite s-sniper" style="--s:.85"></span></div><h3>Sniper Bug</h3><p>Keeps its distance and takes careful aim.</p></div>
+      <div class="card character reveal"><div class="stage"><img src="assets/img/mace.png" alt="Spiky block" width="110" height="110" style="animation:wobble 3s ease-in-out infinite"></div><h3>Spike Block</h3><p>Looks grumpy, so keep your distance.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2 class="title-ribbon reveal">A peek at the levels</h2>
+    <div class="grid g3">
+      <img class="shot reveal" src="assets/img/lvl_one.webp" alt="Level one artwork" loading="lazy">
+      <img class="shot reveal" src="assets/img/lvl_path.webp" alt="The Frozen Path level artwork" loading="lazy">
+      <img class="shot reveal" src="assets/img/lvl_switch.webp" alt="The Frozen Switch level artwork" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="card reveal" style="text-align:center">
+      <h2>Need help or have a question?</h2>
+      <p>We read every message. Write to <a href="mailto:shahzad.jamil@gmail.com">shahzad.jamil@gmail.com</a> or use the support page.</p>
+      <div class="btn-row"><a class="btn green" href="support.html">Go to Support</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="display" style="font-size:1.5rem;font-weight:800">Shards Of Light</div>
+        <p style="max-width:340px;margin:.3em 0 0">A snowy platformer adventure about collecting shards of light. Made with care by VirtueNetz.</p>
+        <div style="margin-top:10px"><span class="sprite s-idle" style="--s:.4"></span> <span class="sprite s-crab" style="--s:.4"></span> <span class="sprite s-imp" style="--s:.4"></span></div>
+      </div>
+      <div class="links">
+        <strong>Pages</strong>
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="support.html">Contact &amp; Support</a>
+      </div>
+      <div class="links">
+        <strong>Contact</strong>
+        <a href="mailto:shahzad.jamil@gmail.com">shahzad.jamil@gmail.com</a>
+        <span>Developer: VirtueNetz</span>
+        <span>Android package: com.virtuenetz.shardsoflight</span>
+      </div>
+    </div>
+    <small>&copy; <span id="year">2026</span> VirtueNetz. All rights reserved. Shards Of Light is a trademark of VirtueNetz. Google Play and the Google Play logo are trademarks of Google LLC.</small>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=2"></script>
+</body>
+</html>
